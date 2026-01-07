@@ -4,6 +4,14 @@ const letter3 = document.getElementById('letter3')
 const letter4 = document.getElementById('letter4')
 const letter5 = document.getElementById('letter5')
 
+const appleImg = document.getElementById('apple-img')
+
+appleImg.addEventListener('click', function() {
+    const imgSound = document.getElementById('apple-sound')
+    imgSound.play()
+    
+})
+
 letter1.addEventListener('keyup', (e) => {
     if (letter1.value === "A" || letter1.value === "a") {
         letter1.style.backgroundColor = 'lime'
